@@ -219,3 +219,12 @@ main p,main li,main td{overflow-wrap:anywhere}
 @media(max-width:700px){.blog-list{grid-template-columns:1fr}}
 .hero.has-hero h1 span{color:#8FE9E9}.hero.has-hero .hero-bg{object-position:70% center}.hero.has-hero{padding:96px 0}@media(max-width:560px){.hero.has-hero{padding:56px 0}.hero.has-hero .hero-bg{object-position:62% center}}
 @media(min-width:901px){.hero.has-hero{background:#0F2A3D}.hero.has-hero .hero-bg{left:auto;right:0;width:76%;object-position:center}.hero.has-hero:before{background:linear-gradient(90deg,#0F2A3D 0%,#0F2A3D 26%,rgba(15,42,61,.6) 42%,rgba(15,42,61,.1) 70%,rgba(15,42,61,0) 100%)}.hero.has-hero .wrap{max-width:1160px}.hero.has-hero .wrap>*{max-width:540px}}
+
+/* local resources */
+.resbox{margin:28px 0}
+.resbox .resgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:12px 0 6px}
+.resbox .res{border:1px solid rgba(127,127,127,.28);border-radius:12px;padding:14px 16px;background:rgba(127,127,127,.06)}
+.resbox .res h3{font-size:1.02rem;margin:0 0 4px}
+.resbox .res p{font-size:.95rem;line-height:1.55;margin:0}
+.resbox .resnote{font-size:.9rem;opacity:.85}
+@media(max-width:768px){.resbox .resgrid{grid-template-columns:1fr}}
